@@ -1,0 +1,23 @@
+cat << 'EOF' > push_model.py
+from huggingface_hub import HfApi
+
+# 1. Setup
+api = HfApi()
+YOUR_HF_USERNAME = "ernestpascual" # Change this to your Hugging Face username!
+MODEL_NAME = "qwen2.5-vl-personality" # What you want to call it
+
+# 2. Create the repository
+repo_id = f"{YOUR_HF_USERNAME}/{MODEL_NAME}"
+print(f"Creating repository: {repo_id}...")
+api.create_repo(repo_id=repo_id, exist_ok=True)
+
+# 3. Upload the adapter folder
+print("Uploading adapter weights... this will take just a few seconds on the MI300X connection.")
+api.upload_folder(
+    folder_path="./final-qwen-adapter",
+    repo_id=repo_id,
+    repo_type="model"
+)
+
+print(f"🎉 Success! Your model is now live at: https://huggingface.co/{repo_id}")
+EOF

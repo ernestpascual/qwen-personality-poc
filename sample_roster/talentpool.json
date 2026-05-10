@@ -1,0 +1,245 @@
+{
+    "talent_pool": [
+      {
+        "id": 1,
+        "name": "Alex",
+        "mbti": "INTJ",
+        "ocean_profile": {
+          "openness": 0.85,
+          "conscientiousness": 0.90,
+          "extraversion": 0.20,
+          "agreeableness": 0.35,
+          "neuroticism": 0.30
+        }
+      },
+      {
+        "id": 2,
+        "name": "Beatriz",
+        "mbti": "ENFP",
+        "ocean_profile": {
+          "openness": 0.95,
+          "conscientiousness": 0.40,
+          "extraversion": 0.85,
+          "agreeableness": 0.80,
+          "neuroticism": 0.45
+        }
+      },
+      {
+        "id": 3,
+        "name": "Chen",
+        "mbti": "ISTP",
+        "ocean_profile": {
+          "openness": 0.50,
+          "conscientiousness": 0.35,
+          "extraversion": 0.30,
+          "agreeableness": 0.45,
+          "neuroticism": 0.25
+        }
+      },
+      {
+        "id": 4,
+        "name": "Diana",
+        "mbti": "ESFJ",
+        "ocean_profile": {
+          "openness": 0.40,
+          "conscientiousness": 0.85,
+          "extraversion": 0.80,
+          "agreeableness": 0.90,
+          "neuroticism": 0.35
+        }
+      },
+      {
+        "id": 5,
+        "name": "Elias",
+        "mbti": "INTP",
+        "ocean_profile": {
+          "openness": 0.90,
+          "conscientiousness": 0.30,
+          "extraversion": 0.15,
+          "agreeableness": 0.40,
+          "neuroticism": 0.20
+        }
+      },
+      {
+        "id": 6,
+        "name": "Fiona",
+        "mbti": "ENTJ",
+        "ocean_profile": {
+          "openness": 0.80,
+          "conscientiousness": 0.95,
+          "extraversion": 0.90,
+          "agreeableness": 0.25,
+          "neuroticism": 0.15
+        }
+      },
+      {
+        "id": 7,
+        "name": "Gabriel",
+        "mbti": "ISFP",
+        "ocean_profile": {
+          "openness": 0.75,
+          "conscientiousness": 0.30,
+          "extraversion": 0.35,
+          "agreeableness": 0.85,
+          "neuroticism": 0.40
+        }
+      },
+      {
+        "id": 8,
+        "name": "Hannah",
+        "mbti": "ESTJ",
+        "ocean_profile": {
+          "openness": 0.30,
+          "conscientiousness": 0.95,
+          "extraversion": 0.75,
+          "agreeableness": 0.35,
+          "neuroticism": 0.20
+        }
+      },
+      {
+        "id": 9,
+        "name": "Ian",
+        "mbti": "INFJ",
+        "ocean_profile": {
+          "openness": 0.85,
+          "conscientiousness": 0.75,
+          "extraversion": 0.25,
+          "agreeableness": 0.80,
+          "neuroticism": 0.45
+        }
+      },
+      {
+        "id": 10,
+        "name": "Julia",
+        "mbti": "ESTP",
+        "ocean_profile": {
+          "openness": 0.45,
+          "conscientiousness": 0.40,
+          "extraversion": 0.90,
+          "agreeableness": 0.45,
+          "neuroticism": 0.10
+        }
+      },
+      {
+        "id": 11,
+        "name": "Kevin",
+        "mbti": "ENFJ",
+        "ocean_profile": {
+          "openness": 0.80,
+          "conscientiousness": 0.85,
+          "extraversion": 0.95,
+          "agreeableness": 0.95,
+          "neuroticism": 0.30
+        }
+      },
+      {
+        "id": 12,
+        "name": "Liam",
+        "mbti": "ISTJ",
+        "ocean_profile": {
+          "openness": 0.25,
+          "conscientiousness": 0.98,
+          "extraversion": 0.20,
+          "agreeableness": 0.50,
+          "neuroticism": 0.15
+        }
+      },
+      {
+        "id": 13,
+        "name": "Maya",
+        "mbti": "ISFJ",
+        "ocean_profile": {
+          "openness": 0.35,
+          "conscientiousness": 0.90,
+          "extraversion": 0.30,
+          "agreeableness": 0.95,
+          "neuroticism": 0.25
+        }
+      },
+      {
+        "id": 14,
+        "name": "Noah",
+        "mbti": "ENTP",
+        "ocean_profile": {
+          "openness": 0.98,
+          "conscientiousness": 0.25,
+          "extraversion": 0.85,
+          "agreeableness": 0.30,
+          "neuroticism": 0.35
+        }
+      },
+      {
+        "id": 15,
+        "name": "Olivia",
+        "mbti": "INFP",
+        "ocean_profile": {
+          "openness": 0.90,
+          "conscientiousness": 0.20,
+          "extraversion": 0.25,
+          "agreeableness": 0.90,
+          "neuroticism": 0.55
+        }
+      },
+      {
+        "id": 16,
+        "name": "Paul",
+        "mbti": "ESFP",
+        "ocean_profile": {
+          "openness": 0.60,
+          "conscientiousness": 0.35,
+          "extraversion": 0.95,
+          "agreeableness": 0.75,
+          "neuroticism": 0.20
+        }
+      },
+      {
+        "id": 17,
+        "name": "Quinn",
+        "mbti": "INTJ",
+        "ocean_profile": {
+          "openness": 0.92,
+          "conscientiousness": 0.88,
+          "extraversion": 0.15,
+          "agreeableness": 0.20,
+          "neuroticism": 0.25
+        }
+      },
+      {
+        "id": 18,
+        "name": "Riley",
+        "mbti": "ENFP",
+        "ocean_profile": {
+          "openness": 0.98,
+          "conscientiousness": 0.35,
+          "extraversion": 0.90,
+          "agreeableness": 0.85,
+          "neuroticism": 0.40
+        }
+      },
+      {
+        "id": 19,
+        "name": "Sophia",
+        "mbti": "ISTP",
+        "ocean_profile": {
+          "openness": 0.55,
+          "conscientiousness": 0.45,
+          "extraversion": 0.25,
+          "agreeableness": 0.30,
+          "neuroticism": 0.15
+        }
+      },
+      {
+        "id": 20,
+        "name": "Tyler",
+        "mbti": "ENTJ",
+        "ocean_profile": {
+          "openness": 0.75,
+          "conscientiousness": 0.92,
+          "extraversion": 0.88,
+          "agreeableness": 0.40,
+          "neuroticism": 0.20
+        }
+      }
+    ]
+  }
+  
